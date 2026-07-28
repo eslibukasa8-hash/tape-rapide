@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Typing Game</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <div class="container">
+            <h1>Tape rapide avec esli</h1>
+            <div class="stats">
+                <div class="card">
+                    <small>Temps</small>
+                    <h2 id="time">60</h2>
+                </div>
+                <div class="card">
+                    <small>Score</small><h2 id="score">0</h2>
+                </div>
+                <div class="card">
+                    <small>WPM</small>
+                    <h2 id="wpm">0</h2>
+                </div>
+            </div>
+            <div class="progress">
+                <div id="progressBar">
+
+                </div>
+            </div>
+            <div class="wordbox">
+                <div id="word" class="word"></div>
+            </div>
+            <input id="input" placeholder="Tapez ici...">
+            <button>Rejouer</button>
+            <script src="app.js/app.js"></script>
+            <script src="app.js/script.js"></script>
+        </div>
+        <div id="resultModal" class="result-modal">
+
+    <div class="result-card">
+
+        <h2>🏆 Partie terminée</h2>
+
+        <div class="result-row">
+            <span>Score</span>
+            <strong id="finalScore">0</strong>
+        </div>
+
+        <div class="result-row">
+            <span>WPM</span>
+            <strong id="finalWpm">0</strong>
+        </div>
+
+        <div class="result-row">
+            <span>Temps</span>
+            <strong id="finalTime">60 s</strong>
+        </div>
+
+        <button id="playAgain">
+            🔄 Rejouer
+        </button>
+
+    </div>
+
+</div>
+    </body>
+</html>
